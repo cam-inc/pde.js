@@ -12,9 +12,8 @@
 
 > [!WARNING]
 > **This project is no longer maintained.**
-> PDEJS is no longer used by its maintainers and will not receive updates,
-> bug fixes, or security patches. The repository has been archived and is read-only,
-> and the documentation site has been taken down.
+> It will not receive any further updates, bug fixes, or security patches.
+> The repository has been archived and is read-only, and the documentation site has been taken down.
 > Feel free to fork it under the terms of the Apache-2.0 license.
 
 ## About PDEJS
