@@ -1,5 +1,9 @@
 # Contributing to PDEJS
 
+> [!WARNING]
+> This project is no longer maintained and the repository has been archived.
+> Issues and pull requests are no longer accepted.
+
 ---
 
 We would like to encourage everyone to help and support this project by contributing.
