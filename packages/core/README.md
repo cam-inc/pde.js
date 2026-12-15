@@ -5,21 +5,17 @@
   <h1>
     PDEJS
   </h1>
-  <h3>
-    🚜 CURRENTLY IN EARLY DEVELOPMENT 🚜
-  </h3>
   <p>
-    Breaking changes often may occur
-  </p>
-  <p>
-    <a href="https://cam-inc.github.io/pde.js">Docs</a>
-    <span>・</span>
     <a href="https://codesandbox.io/s/pdejs-demo-yo1787?file=/src/index.ts">Demo</a>
   </p>
-  <p>
-    <a href="https://github.com/cam-inc/pde.js/issues/new">Report Bugs / Request Features</a>
-  </p>
 </div>
+
+> [!WARNING]
+> **This project is no longer maintained.**
+> PDEJS is no longer used by its maintainers and will not receive updates,
+> bug fixes, or security patches. The repository has been archived and is read-only,
+> and the documentation site has been taken down.
+> Feel free to fork it under the terms of the Apache-2.0 license.
 
 ## About PDEJS
 
